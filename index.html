@@ -1,57 +1,155 @@
+
 <!DOCTYPE html>
 <html lang="az">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Qadient — Oyun dünyası</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #101522;
-      color: white;
-      text-align: center;
-    }
-    header {
-      padding: 55px 20px;
-      background: #19243a;
-    }
-    h1 {
-      font-size: 42px;
-      color: #55d6be;
-    }
-    p {
-      color: #c5ccda;
-    }
-    main {
-      padding: 45px 20px;
-    }
-    .game {
-      display: inline-block;
-      padding: 25px;
-      margin: 10px;
-      background: #202e46;
-      border-radius: 15px;
-    }
-    footer {
-      padding: 25px;
-      color: #9ca8ba;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QADIENT | Rəsmi sayt</title>
+<meta name="description" content="Qadient — rəqəmsal oyun və əyləncə dünyası.">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:#080d18;color:#f5f5f5;
+ font-family:Arial,sans-serif;
+}
+header{
+ display:flex;justify-content:space-between;
+ align-items:center;padding:22px 7%;
+ border-bottom:1px solid #ffffff16;
+}
+.logo{font-size:27px;font-weight:900;letter-spacing:4px;color:#e5c783}
+nav{display:flex;gap:25px}
+nav a{color:#c5cad5;text-decoration:none;font-size:14px}
+nav a:hover{color:#e5c783}
+.hero{
+ min-height:540px;padding:110px 8%;
+ display:flex;flex-direction:column;justify-content:center;
+ background:
+ radial-gradient(ellipse at 80% 35%,#174d5744,transparent 45%),
+ radial-gradient(ellipse at 20% 80%,#8e6b2930,transparent 45%),
+ #080d18;
+}
+.tag{color:#e5c783;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(48px,9vw,90px);margin:20px 0 12px;letter-spacing:5px}
+h1 span{color:#e5c783}
+.hero p{color:#aeb8c8;max-width:540px;line-height:1.8;font-size:17px}
+.button{
+ display:inline-block;margin-top:25px;padding:15px 27px;
+ border:1px solid #c9a85e;border-radius:5px;
+ color:#e5c783;text-decoration:none;width:max-content;
+}
+section{padding:75px 8%}
+.section-tag{color:#c9a85e;font-size:12px;letter-spacing:3px}
+h2{font-size:34px;margin:12px 0 15px}
+.description{color:#aeb8c8;line-height:1.8;max-width:650px}
+.games{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:20px;margin-top:35px;
+}
+.game{
+ padding:30px;border:1px solid #ffffff18;
+ border-radius:12px;background:linear-gradient(145deg,#172338,#0d1422);
+ transition:.25s;
+}
+.game:hover{transform:translateY(-5px);border-color:#c9a85e88}
+.game .number{color:#c9a85e;font-size:13px;letter-spacing:2px}
+.game h3{font-size:22px;margin:18px 0 10px}
+.game p{color:#aeb8c8;line-height:1.7;font-size:14px}
+.about{
+ background:#101a2a;border-top:1px solid #ffffff12;
+ border-bottom:1px solid #ffffff12;
+}
+footer{
+ padding:35px 8%;display:flex;justify-content:space-between;
+ gap:20px;flex-wrap:wrap;color:#8995a8;font-size:13px;
+}
+footer strong{color:#e5c783;letter-spacing:3px}
+@media(max-width:650px){
+ header{padding:18px 5%;align-items:flex-start;gap:15px;flex-direction:column}
+ nav{gap:15px;flex-wrap:wrap}
+ .hero{padding:85px 7%;min-height:460px}
+ section{padding:60px 7%}
+ .games{grid-template-columns:1fr}
+ h2{font-size:29px}
+ footer{flex-direction:column}
+}
+</style>
 </head>
 <body>
-  <header>
-    <h1>QADIENT</h1>
-    <p>Oyun dünyasına xoş gəlmisiniz!</p>
-  </header>
 
-  <main>
-    <h2>Oyunlarımız</h2>
-    <div class="game">Oyunlar tezliklə burada!</div>
-  </main>
+<header>
+ <div class="logo">QADIENT</div>
+ <nav>
+  <a href="#home">Ana səhifə</a>
+  <a href="#games">Oyunlarımız</a>
+  <a href="#about">Haqqımızda</a>
+ </nav>
+</header>
 
-  <footer>
-    © 2026 Qadient. Bütün hüquqlar qorunur.
-  </footer>
+<main>
+<section class="hero" id="home">
+ <div class="tag">RƏSMİ QADIENT PLATFORMASI</div>
+ <h1>OYUNUN <span>YENİ</span><br>DÜNYASI</h1>
+ <p>
+  Qadient oyun, məntiq və yaradıcılığı bir araya gətirən
+  rəqəmsal əyləncə layihəsidir. Oyunlarımızı kəşf edin
+  və dünyamızla tanış olun.
+ </p>
+ <a class="button" href="#games">Oyunlarımızı kəşf et</a>
+</section>
+
+<section id="games">
+ <div class="section-tag">QADIENT KOLLEKSİYASI</div>
+ <h2>Oyunlarımız</h2>
+ <p class="description">
+  Hər oyunun öz qaydası, məqsədi və fərqli oyun təcrübəsi var.
+  Oyunlarımız haqqında məlumatlarla tanış olun.
+ </p>
+
+ <div class="games">
+  <article class="game">
+   <div class="number">01 / MƏNTİQ</div>
+   <h3>Altıbucaq</h3>
+   <p>Altıbucaqlı fiqurları birləşdirərək məntiqi tapşırıqları həll edin.</p>
+  </article>
+
+  <article class="game">
+   <div class="number">02 / ƏYLƏNCƏ</div>
+   <h3>Çarxı Fələk</h3>
+   <p>Çarxın fırlanması və nəticəni gözləmək üzərində qurulan oyun.</p>
+  </article>
+
+  <article class="game">
+   <div class="number">03 / YARIŞ</div>
+   <h3>Avtobus Yarışı</h3>
+   <p>Avtobusları müəyyən edilmiş dayanacağa çatdırmaq üçün yarışın.</p>
+  </article>
+
+  <article class="game">
+   <div class="number">04 / ZEKA</div>
+   <h3>Rəqəm Kodu</h3>
+   <p>Rəqəmləri və gizli kodları tapmaq bacarığınızı sınayın.</p>
+  </article>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="section-tag">BİZ KİMİK?</div>
+ <h2>Qadient haqqında</h2>
+ <p class="description">
+  Qadient müxtəlif oyun ideyalarını vahid platformada
+  birləşdirmək məqsədi daşıyan müstəqil oyun layihəsidir.
+  Məqsədimiz maraqlı və fərqli oyun təcrübələri yaratmaqdır.
+ </p>
+</section>
+</main>
+
+<footer>
+ <strong>QADIENT</strong>
+ <span>© 2026 Qadient. Bütün hüquqlar qorunur.</span>
+ <span>Rəsmi məlumat platforması</span>
+</footer>
+
 </body>
 </html>
